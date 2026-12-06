@@ -1,6 +1,9 @@
-/node_modules
-/public/build
-/public/hot
-/vendor
 .env
-storage/*.key
+/vendor/
+/node_modules/
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*.php
