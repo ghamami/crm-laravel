@@ -1,0 +1,13 @@
+
+---
+deployment:
+  tasks:
+    - /bin/cp -R app /home3/wffpvqrg/crm-laravel/
+    - /bin/cp -R bootstrap /home3/wffpvqrg/crm-laravel/
+    - /bin/cp -R config /home3/wffpvqrg/crm-laravel/
+    - /bin/cp -R database /home3/wffpvqrg/crm-laravel/
+    - /bin/cp -R public /home3/wffpvqrg/crm-laravel/
+    - /bin/cp -R resources /home3/wffpvqrg/crm-laravel/
+    - /bin/cp -R routes /home3/wffpvqrg/crm-laravel/
+    - /bin/cp -R vendor /home3/wffpvqrg/crm-laravel/
+    - /bin/cp artisan composer.json composer.lock /home3/wffpvqrg/crm-laravel/
